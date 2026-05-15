@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gym Locations — 2026 NA Coptic League</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:Arial, sans-serif;background:#fff;color:#222;line-height:1.5;}
+
+/* ── Header ── */
+.header{background:#7d1a1a;padding:20px 20px 18px;text-align:center;position:relative;overflow:hidden;}
+.header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#c9b5a5,#e07878,#c9b5a5);}
+.header h1{font-family:Arial, sans-serif;font-size:1.5rem;color:#e8b4b4;font-weight:800;letter-spacing:.02em;}
+.header .sub{font-size:.72rem;color:#c98a8a;margin-top:5px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;}
+
+/* ── Main ── */
+.main{max-width:780px;margin:0 auto;padding:18px 14px 28px;width:100%;}
+
+.intro{background:#fdf5e8;border-left:4px solid #d4a55a;padding:12px 14px;border-radius:4px;margin-bottom:18px;font-size:.88rem;color:#5c3a10;}
+.intro strong{color:#7d1a1a;}
+
+/* ── Region heading ── */
+.region{display:flex;align-items:center;gap:12px;margin:22px 0 12px;}
+.region-name{font-family:Arial, sans-serif;font-size:1.1rem;font-weight:800;color:#5c1010;white-space:nowrap;text-transform:uppercase;letter-spacing:.06em;}
+.region-count{font-size:.72rem;font-weight:700;color:#fff;background:#7d1a1a;padding:3px 10px;border-radius:10px;white-space:nowrap;}
+.region-line{flex:1;height:1px;background:#b8a492;}
+
+/* ── Gym card ── */
+.gym{background:#fff;border:1px solid #eee4dc;border-radius:10px;padding:14px 16px;margin-bottom:10px;box-shadow:0 1px 4px rgba(80,20,20,.05);position:relative;display:block;color:inherit;text-decoration:none;transition:transform .12s,box-shadow .12s,border-color .12s;}
+.gym:hover{transform:translateY(-2px);box-shadow:0 4px 14px rgba(80,20,20,.12);border-color:#d4a55a;}
+.gym::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:#7d1a1a;border-top-left-radius:10px;border-bottom-left-radius:10px;}
+
+.gym-row{display:flex;align-items:flex-start;gap:12px;}
+.gym-code{flex-shrink:0;background:#e8d8b8;color:#5c1010;font-weight:800;font-size:.78rem;padding:6px 10px;border-radius:6px;letter-spacing:.04em;min-width:50px;text-align:center;font-family:Arial, sans-serif;}
+.gym-info{flex:1;min-width:0;}
+.gym-name{font-size:1rem;font-weight:800;color:#5c1010;margin-bottom:4px;line-height:1.3;}
+.gym-addr{font-size:.85rem;color:#555;line-height:1.4;}
+.gym-link{font-size:.78rem;color:#7d1a1a;font-weight:700;margin-top:6px;display:inline-flex;align-items:center;gap:4px;}
+.gym-link::after{content:'›';font-size:1.1rem;line-height:1;transition:transform .15s;}
+.gym:hover .gym-link::after{transform:translateX(2px);}
+
+.gym.tbd::before{background:#999;}
+.gym.tbd .gym-code{background:#eee;color:#888;}
+.gym.tbd .gym-addr{font-style:italic;color:#999;}
+.gym.tbd .gym-link{color:#888;}
+
+/* ── Foot ── */
+.foot{text-align:center;padding:22px 16px 6px;font-size:.78rem;color:#7d1a1a;font-weight:600;}
+.foot .disc{font-size:.72rem;color:#888;margin-top:6px;font-weight:400;font-style:italic;}
+
+@media (max-width:480px){
+  .header h1{font-size:1.3rem;}
+  .header .sub{font-size:.66rem;}
+  .main{padding:14px 10px 24px;}
+  .gym-row{gap:10px;}
+  .gym-code{font-size:.72rem;padding:5px 8px;min-width:44px;}
+  .gym-name{font-size:.94rem;}
+  .gym-addr{font-size:.82rem;}
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Gym Locations</h1>
+  <div class="sub">2026 Season · Tap any gym for directions</div>
+</div>
+
+<div class="main">
+
+  <div class="intro">
+    <strong>10 venues across NY & NJ.</strong> Each card shows the venue code used on the schedule. Tap any gym to open Google Maps directions.
+  </div>
+
+  <!-- NEW YORK -->
+  <div class="region">
+    <span class="region-name">New York</span>
+    <span class="region-count">5</span>
+    <div class="region-line"></div>
+  </div>
+
+  <a class="gym" href="https://www.google.com/maps/search/?api=1&query=Holy+Child+Catholic+Church+4747+Amboy+Rd+Staten+Island+NY+10312" target="_blank" rel="noopener">
+    <div class="gym-row">
+      <div class="gym-code">HC</div>
+      <div class="gym-info">
+        <div class="gym-name">Holy Child Catholic Church</div>
+        <div class="gym-addr">4747 Amboy Rd<br>Staten Island, NY 10312</div>
+        <div class="gym-link">Open in Maps</div>
+      </div>
+    </div>
+  </a>
+
+  <a class="gym" href="https://www.google.com/maps/search/?api=1&query=St+George+Community+Center+6209+11th+Ave+Brooklyn+NY+11219" target="_blank" rel="noopener">
+    <div class="gym-row">
+      <div class="gym-code">BK</div>
+      <div class="gym-info">
+        <div class="gym-name">St. George Community Center</div>
+        <div class="gym-addr">6209 11th Ave<br>Brooklyn, NY 11219</div>
+        <div class="gym-link">Open in Maps</div>
+      </div>
+    </div>
+  </a>
+
+  <a class="gym" href="https://www.google.com/maps/search/?api=1&query=St+Mark+Coptic+Center+90+Woodbury+Rd+Woodbury+NY+11797" target="_blank" rel="noopener">
+    <div class="gym-row">
+      <div class="gym-code">LI</div>
+      <div class="gym-info">
+        <div class="gym-name">St. Mark Coptic Center (Long Island)</div>
+        <div class="gym-addr">90 Woodbury Rd<br>Woodbury, NY 11797</div>
+        <div class="gym-link">Open in Maps</div>
+      </div>
+    </div>
+  </a>
+
+  <a class="gym" href="https://www.google.com/maps/search/?api=1&query=CYO+MIV+6541+Hylan+Blvd+Staten+Island+NY+10309" target="_blank" rel="noopener">
+    <div class="gym-row">
+      <div class="gym-code">CYO</div>
+      <div class="gym-info">
+        <div class="gym-name">CYO MIV</div>
+        <div class="gym-addr">6541 Hylan Blvd<br>Staten Island, NY 10309</div>
+        <div class="gym-link">Open in Maps</div>
+      </div>
+    </div>
+  </a>
+
+  <a class="gym" href="https://www.google.com/maps/search/?api=1&query=St+John+Neumann+1380+Arthur+Kill+Rd+Staten+Island+NY+10309" target="_blank" rel="noopener">
+    <div class="gym-row">
+      <div class="gym-code">SJN</div>
+      <div class="gym-info">
+        <div class="gym-name">St. John Neumann</div>
+        <div class="gym-addr">1380 Arthur Kill Rd<br>Staten Island, NY 10309</div>
+        <div class="gym-link">Open in Maps</div>
+      </div>
+    </div>
+  </a>
+
+  <!-- NEW JERSEY -->
+  <div class="region">
+    <span class="region-name">New Jersey</span>
+    <span class="region-count">4</span>
+    <div class="region-line"></div>
+  </div>
+
+  <a class="gym" href="https://www.google.com/maps/search/?api=1&query=St+Mark+Coptic+Christian+Academy+80+David+St+South+River+NJ+08882" target="_blank" rel="noopener">
+    <div class="gym-row">
+      <div class="gym-code">EB</div>
+      <div class="gym-info">
+        <div class="gym-name">St. Mark Coptic Christian Academy</div>
+        <div class="gym-addr">80 David St<br>South River, NJ 08882</div>
+        <div class="gym-link">Open in Maps</div>
+      </div>
+    </div>
+  </a>
+
+  <a class="gym" href="https://www.google.com/maps/search/?api=1&query=Kimisis+Tis+Theotokou+Greek+Orthodox+Church+20+Hillcrest+Rd+Holmdel+NJ+07733" target="_blank" rel="noopener">
+    <div class="gym-row">
+      <div class="gym-code">GC</div>
+      <div class="gym-info">
+        <div class="gym-name">Kimisis Tis Theotokou Greek Orthodox Church</div>
+        <div class="gym-addr">20 Hillcrest Rd<br>Holmdel, NJ 07733</div>
+        <div class="gym-link">Open in Maps</div>
+      </div>
+    </div>
+  </a>
+
+  <a class="gym" href="https://www.google.com/maps/search/?api=1&query=Saint+George+Greek+Orthodox+Church+818+Valley+Rd+Clifton+NJ+07013" target="_blank" rel="noopener">
+    <div class="gym-row">
+      <div class="gym-code">SGG</div>
+      <div class="gym-info">
+        <div class="gym-name">Saint George Greek Orthodox Church</div>
+        <div class="gym-addr">818 Valley Rd<br>Clifton, NJ 07013</div>
+        <div class="gym-link">Open in Maps</div>
+      </div>
+    </div>
+  </a>
+
+  <a class="gym" href="https://www.google.com/maps/search/?api=1&query=Multi+Sports+Kingdom+2+Timber+Ln+Marlboro+Township+NJ+07746" target="_blank" rel="noopener">
+    <div class="gym-row">
+      <div class="gym-code">MSK1</div>
+      <div class="gym-info">
+        <div class="gym-name">Multi Sports Kingdom — Court #1</div>
+        <div class="gym-addr">2 Timber Ln<br>Marlboro Township, NJ 07746</div>
+        <div class="gym-link">Open in Maps</div>
+      </div>
+    </div>
+  </a>
+
+  <a class="gym" href="https://www.google.com/maps/search/?api=1&query=Multi+Sports+Kingdom+2+Timber+Ln+Marlboro+Township+NJ+07746" target="_blank" rel="noopener">
+    <div class="gym-row">
+      <div class="gym-code">MSK2</div>
+      <div class="gym-info">
+        <div class="gym-name">Multi Sports Kingdom — Court #2</div>
+        <div class="gym-addr">2 Timber Ln<br>Marlboro Township, NJ 07746</div>
+        <div class="gym-link">Open in Maps</div>
+      </div>
+    </div>
+  </a>
+
+</div>
+
+<div class="foot">
+  NA Coptic League · 2026 Season
+  <div class="disc">Questions? Contact your church coordinator or email contact@nacopticleague.com</div>
+</div>
+
+</body>
+</html>
